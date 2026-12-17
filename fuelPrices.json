@@ -1,0 +1,415 @@
+{
+  "source": {
+    "name": "Hemen Hesap akaryakıt fiyat veri seti",
+    "url": "https://www.hemenhesap.com/arastirma/iller-arasi-akaryakit-fiyatlari-2026",
+    "asOf": "2026-12-03"
+  },
+  "cities": {
+    "Adana": {
+      "benzin": 74.5,
+      "motorin": 93.4,
+      "lpg": 46.91
+    },
+    "Adıyaman": {
+      "benzin": 74.9,
+      "motorin": 93.8,
+      "lpg": 47.14
+    },
+    "Afyonkarahisar": {
+      "benzin": 74.8,
+      "motorin": 93.8,
+      "lpg": 46.5
+    },
+    "Ağrı": {
+      "benzin": 75.3,
+      "motorin": 94.2,
+      "lpg": 48.49
+    },
+    "Amasya": {
+      "benzin": 74.3,
+      "motorin": 93.1,
+      "lpg": 47.09
+    },
+    "Ankara": {
+      "benzin": 73.7,
+      "motorin": 92.6,
+      "lpg": 46.59
+    },
+    "Antalya": {
+      "benzin": 74.9,
+      "motorin": 93.9,
+      "lpg": 46.7
+    },
+    "Artvin": {
+      "benzin": 74.6,
+      "motorin": 93.5,
+      "lpg": 47.99
+    },
+    "Aydın": {
+      "benzin": 74.3,
+      "motorin": 93.1,
+      "lpg": 46.6
+    },
+    "Balıkesir": {
+      "benzin": 74.4,
+      "motorin": 93.2,
+      "lpg": 46
+    },
+    "Bilecik": {
+      "benzin": 73.7,
+      "motorin": 92.3,
+      "lpg": 45.9
+    },
+    "Bingöl": {
+      "benzin": 75.3,
+      "motorin": 94.2,
+      "lpg": 47.59
+    },
+    "Bitlis": {
+      "benzin": 75.4,
+      "motorin": 94.3,
+      "lpg": 47.21
+    },
+    "Bolu": {
+      "benzin": 73.8,
+      "motorin": 92.4,
+      "lpg": 46.29
+    },
+    "Burdur": {
+      "benzin": 74.7,
+      "motorin": 93.7,
+      "lpg": 46.7
+    },
+    "Bursa": {
+      "benzin": 73.8,
+      "motorin": 92.4,
+      "lpg": 45.9
+    },
+    "Çanakkale": {
+      "benzin": 74.4,
+      "motorin": 93.2,
+      "lpg": 46.1
+    },
+    "Çankırı": {
+      "benzin": 74.1,
+      "motorin": 93,
+      "lpg": 46.79
+    },
+    "Çorum": {
+      "benzin": 74.3,
+      "motorin": 93.2,
+      "lpg": 46.69
+    },
+    "Denizli": {
+      "benzin": 74.6,
+      "motorin": 93.4,
+      "lpg": 46.4
+    },
+    "Diyarbakır": {
+      "benzin": 75.2,
+      "motorin": 94.1,
+      "lpg": 47.56
+    },
+    "Edirne": {
+      "benzin": 73.8,
+      "motorin": 92.7,
+      "lpg": 46.6
+    },
+    "Elazığ": {
+      "benzin": 75.3,
+      "motorin": 94.2,
+      "lpg": 47.11
+    },
+    "Erzincan": {
+      "benzin": 74.7,
+      "motorin": 93.6,
+      "lpg": 47.99
+    },
+    "Erzurum": {
+      "benzin": 74.7,
+      "motorin": 93.6,
+      "lpg": 47.69
+    },
+    "Eskişehir": {
+      "benzin": 73.9,
+      "motorin": 92.6,
+      "lpg": 46
+    },
+    "Gaziantep": {
+      "benzin": 74.6,
+      "motorin": 93.5,
+      "lpg": 46.71
+    },
+    "Giresun": {
+      "benzin": 74.5,
+      "motorin": 93.4,
+      "lpg": 47.29
+    },
+    "Gümüşhane": {
+      "benzin": 74.4,
+      "motorin": 93.3,
+      "lpg": 47.29
+    },
+    "Hakkari": {
+      "benzin": 75.4,
+      "motorin": 94.3,
+      "lpg": 48.27
+    },
+    "Hatay": {
+      "benzin": 74.4,
+      "motorin": 93.3,
+      "lpg": 46.81
+    },
+    "Isparta": {
+      "benzin": 74.8,
+      "motorin": 93.8,
+      "lpg": 46.6
+    },
+    "Mersin": {
+      "benzin": 74.5,
+      "motorin": 93.4,
+      "lpg": 47.21
+    },
+    "İstanbul": {
+      "benzin": 72.6,
+      "motorin": 91.4,
+      "lpg": 46.2
+    },
+    "İzmir": {
+      "benzin": 74,
+      "motorin": 92.8,
+      "lpg": 46.5
+    },
+    "Kars": {
+      "benzin": 74.8,
+      "motorin": 93.7,
+      "lpg": 47.59
+    },
+    "Kastamonu": {
+      "benzin": 74.4,
+      "motorin": 93.3,
+      "lpg": 47.29
+    },
+    "Kayseri": {
+      "benzin": 74.7,
+      "motorin": 93.6,
+      "lpg": 46.59
+    },
+    "Kırklareli": {
+      "benzin": 73.8,
+      "motorin": 92.7,
+      "lpg": 46.5
+    },
+    "Kırşehir": {
+      "benzin": 74,
+      "motorin": 92.9,
+      "lpg": 46.49
+    },
+    "Kocaeli": {
+      "benzin": 73.1,
+      "motorin": 91.8,
+      "lpg": 45.7
+    },
+    "Konya": {
+      "benzin": 74.8,
+      "motorin": 93.7,
+      "lpg": 46.59
+    },
+    "Kütahya": {
+      "benzin": 74.6,
+      "motorin": 93.3,
+      "lpg": 46.6
+    },
+    "Malatya": {
+      "benzin": 74.9,
+      "motorin": 93.7,
+      "lpg": 47.07
+    },
+    "Manisa": {
+      "benzin": 74.1,
+      "motorin": 92.9,
+      "lpg": 46.5
+    },
+    "Kahramanmaraş": {
+      "benzin": 74.7,
+      "motorin": 93.6,
+      "lpg": 46.84
+    },
+    "Mardin": {
+      "benzin": 75.2,
+      "motorin": 94.1,
+      "lpg": 47.24
+    },
+    "Muğla": {
+      "benzin": 74.6,
+      "motorin": 93.4,
+      "lpg": 46.5
+    },
+    "Muş": {
+      "benzin": 75.3,
+      "motorin": 94.2,
+      "lpg": 47.58
+    },
+    "Nevşehir": {
+      "benzin": 74.6,
+      "motorin": 93.5,
+      "lpg": 46.59
+    },
+    "Niğde": {
+      "benzin": 74.5,
+      "motorin": 93.4,
+      "lpg": 46.29
+    },
+    "Ordu": {
+      "benzin": 74.3,
+      "motorin": 93.1,
+      "lpg": 46.89
+    },
+    "Rize": {
+      "benzin": 74.4,
+      "motorin": 93.3,
+      "lpg": 47.29
+    },
+    "Sakarya": {
+      "benzin": 73.4,
+      "motorin": 92.1,
+      "lpg": 45.8
+    },
+    "Samsun": {
+      "benzin": 74.3,
+      "motorin": 93.1,
+      "lpg": 46.89
+    },
+    "Siirt": {
+      "benzin": 75.2,
+      "motorin": 94.1,
+      "lpg": 47.34
+    },
+    "Sinop": {
+      "benzin": 74.4,
+      "motorin": 93.2,
+      "lpg": 47.19
+    },
+    "Sivas": {
+      "benzin": 74.7,
+      "motorin": 93.6,
+      "lpg": 46.99
+    },
+    "Tekirdağ": {
+      "benzin": 73.4,
+      "motorin": 92.3,
+      "lpg": 46.4
+    },
+    "Tokat": {
+      "benzin": 74.4,
+      "motorin": 93.2,
+      "lpg": 47.29
+    },
+    "Trabzon": {
+      "benzin": 74.4,
+      "motorin": 93.3,
+      "lpg": 47.29
+    },
+    "Tunceli": {
+      "benzin": 75.3,
+      "motorin": 94.2,
+      "lpg": 48.01
+    },
+    "Şanlıurfa": {
+      "benzin": 74.8,
+      "motorin": 93.7,
+      "lpg": 47.09
+    },
+    "Uşak": {
+      "benzin": 74.6,
+      "motorin": 93.4,
+      "lpg": 46.6
+    },
+    "Van": {
+      "benzin": 75.3,
+      "motorin": 94.2,
+      "lpg": 47.61
+    },
+    "Yozgat": {
+      "benzin": 74.3,
+      "motorin": 93.2,
+      "lpg": 46.69
+    },
+    "Zonguldak": {
+      "benzin": 73.9,
+      "motorin": 92.6,
+      "lpg": 46.59
+    },
+    "Aksaray": {
+      "benzin": 74.6,
+      "motorin": 93.5,
+      "lpg": 46.59
+    },
+    "Bayburt": {
+      "benzin": 74.6,
+      "motorin": 93.5,
+      "lpg": 47.79
+    },
+    "Karaman": {
+      "benzin": 74.6,
+      "motorin": 93.5,
+      "lpg": 47.11
+    },
+    "Kırıkkale": {
+      "benzin": 74,
+      "motorin": 92.9,
+      "lpg": 46.49
+    },
+    "Batman": {
+      "benzin": 75.2,
+      "motorin": 94.1,
+      "lpg": 47.44
+    },
+    "Şırnak": {
+      "benzin": 75.3,
+      "motorin": 94.2,
+      "lpg": 47.65
+    },
+    "Bartın": {
+      "benzin": 74,
+      "motorin": 92.7,
+      "lpg": 46.49
+    },
+    "Ardahan": {
+      "benzin": 74.8,
+      "motorin": 93.7,
+      "lpg": 47.49
+    },
+    "Iğdır": {
+      "benzin": 75.3,
+      "motorin": 94.2,
+      "lpg": 48.49
+    },
+    "Yalova": {
+      "benzin": 73.4,
+      "motorin": 92.1,
+      "lpg": 45.8
+    },
+    "Karabük": {
+      "benzin": 74.1,
+      "motorin": 92.7,
+      "lpg": 46.29
+    },
+    "Kilis": {
+      "benzin": 74.4,
+      "motorin": 93.3,
+      "lpg": 47.11
+    },
+    "Osmaniye": {
+      "benzin": 74.4,
+      "motorin": 93.3,
+      "lpg": 47.34
+    },
+    "Düzce": {
+      "benzin": 73.6,
+      "motorin": 92.3,
+      "lpg": 46.29
+    }
+  },
+  "generatedAt": "2026-12-17T11:20:00.114Z"
+}
